@@ -18,7 +18,7 @@ Imagine an agent requests a transfer of a tokenized asset. Who authorized it? Wh
 
 [Try the Creation lesson](https://reinoup.com/app/jornada) · [Watch the trailer](https://reinoup.com/trailer) · [Explore the engineering](https://github.com/agronetlabs/reinoup-app)
 
-**[GeoIA](https://github.com/agronetlabs/geoia-platform)** · Geospatial AI for rural property tax review and property valuation in Brazil. [Português](https://github.com/agronetlabs/geoia-platform/blob/main/README.pt-BR.md) · [Website](https://geoia.org/)
+**[GeoIA](https://github.com/agronetlabs/geoia.org)** · Geospatial AI for rural property tax review and property valuation in Brazil. [Português](https://github.com/agronetlabs/geoia.org/blob/main/README.pt-BR.md) · [geoia.org](https://geoia.org/)
 
 **[Banco Billy](https://demo.bancobilly.com)** · An interactive digital banking demo built with fictional accounts and transactions.
 
