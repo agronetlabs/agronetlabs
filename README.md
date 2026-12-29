@@ -16,7 +16,7 @@ Imagine an agent requests a transfer of a tokenized asset. Who authorized it? Wh
 
 **[ReinoUp](https://reinoup.com)** · Bible stories, narrated films and games for families. I build it with Ramon Ferreira. When we wanted to try shorter lessons, we turned one section into a guided journey. Families can still jump straight into a film or a game. A Rust API on Cloudflare Workers supports the web, PWA and Android versions.
 
-[Try the Creation lesson](https://reinoup.com/app/jornada) · [Watch the trailer](https://reinoup.com/trailer) · [Explore the engineering](https://github.com/agronetlabs/reinoup-app)
+[Try the Creation lesson](https://reinoup.com/app/jornada) · [Watch the trailer](https://reinoup.com/trailer) · [English overview](https://github.com/agronetlabs/reinoup.com) · [Português](https://github.com/agronetlabs/reinoup.com/blob/main/README.pt-BR.md)
 
 **[GeoIA](https://github.com/agronetlabs/geoia.org)** · Geospatial AI for rural property tax review and property valuation in Brazil. [Português](https://github.com/agronetlabs/geoia.org/blob/main/README.pt-BR.md) · [geoia.org](https://geoia.org/)
 
